@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37516.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CircassianCalendar", "Circassian_Calender\CircassianCalendar.csproj", "{FA809137-045C-4D34-9A0A-CE610AAC8627}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Circassian_Calender-Console", "..\Circassian_Calender-Console\Circassian_Calender-Console.csproj", "{EFA1BEF9-2E4C-4F26-95A3-6B73A5717A9D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA809137-045C-4D34-9A0A-CE610AAC8627}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA809137-045C-4D34-9A0A-CE610AAC8627}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA809137-045C-4D34-9A0A-CE610AAC8627}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA809137-045C-4D34-9A0A-CE610AAC8627}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFA1BEF9-2E4C-4F26-95A3-6B73A5717A9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFA1BEF9-2E4C-4F26-95A3-6B73A5717A9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFA1BEF9-2E4C-4F26-95A3-6B73A5717A9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFA1BEF9-2E4C-4F26-95A3-6B73A5717A9D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA774B3C-404C-4767-9853-DE040B60FC00}
+	EndGlobalSection
+EndGlobal
