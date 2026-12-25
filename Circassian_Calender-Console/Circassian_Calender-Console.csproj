@@ -9,18 +9,7 @@
     <DockerDefaultTargetOS>Windows</DockerDefaultTargetOS>
     <DockerfileContext>..\Circassian_Calender</DockerfileContext>
   </PropertyGroup>
-
-  <ItemGroup>
-    <Compile Remove="Calendar\**" />
-    <Compile Remove="Events\**" />
-    <EmbeddedResource Remove="Calendar\**" />
-    <EmbeddedResource Remove="Events\**" />
-    <None Remove="Calendar\**" />
-    <None Remove="Events\**" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\Circassian_Calender\Circassian_Calender\CircassianCalendar.csproj" />
-  </ItemGroup>
-
+	<ItemGroup>
+		<ProjectReference Include="..\Circassian_Calender\CircassianCalendar.csproj" />
+	</ItemGroup>
 </Project>
